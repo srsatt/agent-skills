@@ -18,26 +18,30 @@
       "source": "fallow-rs/fallow-skills",
       "sourceType": "github",
       "skillPath": "fallow/skills/fallow/SKILL.md",
-      "computedHash": "8c902156d88f74005ad882e7edf54f3a340bae171fcb4f1306d8fc79c587f963"
+      "computedHash": "183b6188d3956e2dec36a61463fc9ca9ea8e05ed606ef5f39aa8842a576e8960",
+      "commit": "a7cdd40762802200fd7422adfee1c52ab48006bc"
     },
     "fallow-review": {
       "source": "fallow-rs/fallow-skills",
       "sourceType": "github",
       "skillPath": "fallow/skills/fallow-review/SKILL.md",
-      "computedHash": "9765b465bcbc5a1aa407ec306c85cf81e005ae57a1ee9e197958af6474f34296"
+      "computedHash": "d7225ed4328b573e01d570a8bbee519a611e667d4833f300dcce45bc4eba8724",
+      "commit": "a7cdd40762802200fd7422adfee1c52ab48006bc"
     },
     "modern-web-guidance": {
       "source": "GoogleChrome/modern-web-guidance",
       "sourceType": "github",
       "skillPath": "skills/modern-web-guidance/SKILL.md",
-      "computedHash": "9e69ce00dc314b64f6664031b70295ea46c7de93ac682c624808df6e48e08b66"
+      "computedHash": "3bbe99737af239ef4acf33763f7cdf2c9695a0f9a46d07597908a264708d7002",
+      "commit": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6"
     },
     "no-comments": {
       "source": "cursor/plugins",
       "ref": "main",
       "sourceType": "github",
       "skillPath": "pstack/skills/no-comments/SKILL.md",
-      "computedHash": "c6ebd67b8bef1885ff6052a1f6c740d3e8fb92a0d5137db1f1480eb95dcb3049"
+      "computedHash": "1de806dd7db5b65c0d06cda8485be3bc368ae7005c5bb269098bef1fa64b686a",
+      "commit": "4d765844c6c93c170ea776e338068c78f9d56030"
     },
     "nodejs-cli-best-practices": {
       "source": "lirantal/gh-cp",
@@ -49,7 +53,8 @@
       "source": "mblode/agent-skills",
       "sourceType": "github",
       "skillPath": "skills/test-audit/SKILL.md",
-      "computedHash": "c2c212ecc4a3b3d8fe2cde3bb488090b44fd465b690cbecbb4af6b4ff699584b"
+      "computedHash": "54608e253043cb7f3d694aec756ba6169c37de42d71194ffce6810a7328469dd",
+      "commit": "5baae5b03687d64174fee6506d392726a5a6d8f4"
     },
     "testing-anti-patterns": {
       "source": "event4u-app/agent-config",
@@ -61,7 +66,8 @@
       "source": "vercel-labs/agent-skills",
       "sourceType": "github",
       "skillPath": "skills/web-design-guidelines/SKILL.md",
-      "computedHash": "4f68ae07187fb0d1fb78c88b503d089da4cf5a9d9625d1f2e425b1590bf96d92"
+      "computedHash": "5994e4cfd86144903d2ba750f862b9e36af15e3297aac983679e347b99f6cb71",
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb"
     }
   }
 }
