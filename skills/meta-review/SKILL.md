@@ -29,7 +29,8 @@ spots. Run this workflow in a fresh context:
 1. Fix the scope: the exact diff or pull request, its base, and the
    requirement it should satisfy. Review only changed lines and the code they
    affect.
-2. Load and apply `$fallow-review` first. Use its ranking to decide where to
+2. When `$fallow-review` is installed, load and apply it first; otherwise
+   skip this step. Use its ranking to decide where to
    spend attention, and answer its judgment questions about new public
    contracts, boundary crossings, and dependencies.
 3. Load and apply `$code-review-and-quality` for the five-axis pass:
