@@ -1,6 +1,6 @@
 ---
 name: meta-review
-description: Orchestrate graph-grounded review, five-axis code review, test-quality review, comment review, and UI copy review for a comprehensive pass over a diff or pull request. Use when the user invokes meta-review or asks for a maximum-quality review of a change.
+description: "Orchestrate graph-grounded review, five-axis code review, test-quality review, comment review, and UI copy review for a comprehensive pass over a diff or pull request. Use when the user invokes meta-review or asks for a maximum-quality review of a change."
 ---
 
 # Meta review

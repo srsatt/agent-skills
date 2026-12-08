@@ -1,0 +1,26 @@
+import "meta-herdr.pkl" as herdr
+import "meta-review.pkl" as review
+import "meta-test.pkl" as test
+import "meta-ui.pkl" as ui
+import "meta-verify.pkl" as verify
+import "../standalone-pins.pkl" as standalone
+
+local modules = List(herdr, review, test, ui, verify)
+
+requirements = new Mapping<String, List<String>> {
+  for (skill in modules) {
+    [skill.name] = skill.dependencies.keys.toList().filter((name) -> skill.dependencies[name].required)
+  }
+}
+
+output {
+  value = new Mapping {
+    ["skills"] = modules.map((skill) -> new Mapping {
+      ["name"] = skill.name
+      ["document"] = skill.document
+      ["dependencies"] = skill.dependencies
+    })
+    ["standalonePins"] = standalone.names
+  }
+  renderer = new JsonRenderer {}
+}

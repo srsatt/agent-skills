@@ -1,6 +1,6 @@
 ---
 name: meta-verify
-description: Orchestrate acceptance-criteria verification of a change: independent verifier, running the real app, end-to-end tests, failure diagnosis, and test-quality checks, ending in a pass/fail table with evidence. Use when the user invokes meta-verify or asks to verify, prove, or acceptance-check that a change works.
+description: "Orchestrate acceptance-criteria verification of a change: independent verifier, running the real app, end-to-end tests, failure diagnosis, and test-quality checks, ending in a pass/fail table with evidence. Use when the user invokes meta-verify or asks to verify, prove, or acceptance-check that a change works."
 ---
 
 # Meta verify
@@ -28,8 +28,8 @@ fresh context:
    alone: each one observable and checkable with a command or a visible result.
    If the requirement is too vague to produce checkable criteria, ask for it
    instead of inventing them.
-2. If the change has a runnable surface, load `$run` and start the real app or
-   CLI. Exercise each criterion through that surface and record what you saw.
+2. If the change has a runnable surface, use the project’s run instructions to
+   start the real app or CLI. Exercise each criterion through that surface and record what you saw.
 3. If the change touches pages or flows and the repository has an end-to-end
    skill such as `$e2e-test-automator`, load it to run or add the end-to-end
    test that covers the criterion.

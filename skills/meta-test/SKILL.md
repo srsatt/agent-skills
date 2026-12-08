@@ -1,6 +1,6 @@
 ---
 name: meta-test
-description: Orchestrate writing tests for a change: choosing the test type (end-to-end, invariant and property, differential), test-first red-green-refactor, test-quality checks, and a changed-code risk scan. Use when the user invokes meta-test or asks for maximum-quality tests for a feature, bug fix, or diff.
+description: "Orchestrate writing tests for a change: choosing the test type (end-to-end, invariant and property, differential), test-first red-green-refactor, test-quality checks, and a changed-code risk scan. Use when the user invokes meta-test or asks for maximum-quality tests for a feature, bug fix, or diff."
 ---
 
 # Meta test

@@ -2,6 +2,25 @@
 
 Reusable agent skills for product, engineering, and interface work.
 
+## Sources and build
+
+Normal skills live in `src/skills/`; meta-skills live in
+`src/meta-skills/*.pkl`. Edit those sources and run `python3 build.py` to
+compile the tracked `skills/` directory and `skills-lock.json`. The build keeps
+the pinned metadata in `src/skill-pins.json`, merges standalone pins with the
+locked dependencies declared by meta-skills, and rejects undeclared `$skill`
+references. Package, dotfiles, and work-only dependencies remain local sources.
+
+Set up the pre-commit build after cloning:
+
+```sh
+git config --local core.hooksPath .githooks
+```
+
+The hook requires staged source changes, builds the outputs, checks references,
+runs the build tests, and stages the generated files. Use `python3 build.py
+--check` to check for stale outputs without rewriting them.
+
 ## Included skills
 
 - `avoid-ui-neuroslop` removes visible text that only narrates the interface or

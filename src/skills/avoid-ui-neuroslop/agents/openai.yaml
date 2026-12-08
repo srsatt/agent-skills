@@ -1,0 +1,4 @@
+interface:
+  display_name: "Avoid UI Neuroslop"
+  short_description: "Remove purposeless UI copy, effects, and status badges"
+  default_prompt: "Use $avoid-ui-neuroslop to remove UI copy and visual elements that do not help users."

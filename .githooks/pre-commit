@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+root="$(git rev-parse --show-toplevel)"
+cd "$root"
+
+if ! git diff --quiet -- src build.py tests .githooks || [[ -n "$(git ls-files --others --exclude-standard -- src build.py tests .githooks)" ]]; then
+  echo "Stage all skill source and build changes before committing." >&2
+  exit 1
+fi
+
+if ! git diff --quiet -- skills skills-lock.json || ! git diff --cached --quiet -- skills skills-lock.json; then
+  if ! python3 -B build.py --check; then
+    echo "Generated skills have changes that do not match the sources; review them before committing." >&2
+    exit 1
+  fi
+else
+  python3 -B build.py
+fi
+python3 -B -m unittest discover -s tests -p test_build.py
+git add -A -- skills skills-lock.json

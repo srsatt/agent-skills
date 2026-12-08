@@ -1,0 +1,27 @@
+{
+  "files": {
+    "avoid-ui-neuroslop/SKILL.md": "5167b6ab59907c203bf76faf3fbf32f95b5f73e96a6d1085beea3b0f48096d13:0",
+    "avoid-ui-neuroslop/agents/openai.yaml": "11a35bcbc3534f6f723b852f057876d1386d709135f8963714cc2d09938bf9fc:0",
+    "create-checklist/SKILL.md": "5b3a849604c29b84f6f5df789a894b26567d9069c71ceb5e0c44753a241bceef:0",
+    "create-checklist/agents/openai.yaml": "dae0114a47221846b3372c602b3e826c0389dcfcd70430684c283d9c74116a21:0",
+    "create-checklist/references/checklist-template.md": "6a541dab8484d980d22a67952217b7d81547bd77717ac52e195ceb166a26c4d0:0",
+    "create-checklist/references/goal-definitions.md": "82cf988a471ffc5494ec5f901aab33f0fed3f188a3fc8e129b32424232a67055:0",
+    "cross-review/SKILL.md": "d50b55b9c51f45b838a366df253bd03f631a115b1ac93591ca99f02317e07221:0",
+    "cross-review/initial-setup.md": "8b27fcef4829ea2f9d3f5ea9d583ab5f2d1441d04dcfa8de76bb4fe963da08c9:0",
+    "cross-review/scripts/cross-review": "5b28e275228f92bc25e9c0c7b43c303b025f2079529f35598812db20361834b9:111",
+    "cross-review/scripts/setup": "2acd8dcdab9e8f4d6f620ca010e3cef3395505fcac7661704bc5a827023af43b:111",
+    "folio-report/SKILL.md": "94e4e8bd8dc3b07a5301db81b61bb1b452746d5abc22c43156cc786cf0cd8f39:0",
+    "folio-report/agents/openai.yaml": "73402569cf54903fd1289c4b8df017be5e79aa544e83118b09d0f12698deb8bc:0",
+    "folio-report/references/format.md": "7ff9fa69504ef53c54b4c61331061b427f12d438bd2240200652cab6ce8ad726:0",
+    "folio-report/references/runtime.md": "b3801d619f30066308957db1e34b19b2165262310b0109026f2ff39fb6d7755e:0",
+    "meta-herdr/SKILL.md": "94cff6ca719fd772d34ebbef4a01018243f2264d190724b56103cba735fc5c2d:0",
+    "meta-review/SKILL.md": "8e808653f1bccc2de74f9bbc3137cd05af34d68f7a60bb172606a5b185e27123:0",
+    "meta-test/SKILL.md": "dd2a3fdf4d97b90b12171cfb471197dc5d9d4ea67ff6f1e22ffb8459d070b5b8:0",
+    "meta-ui/SKILL.md": "887f1b1dc1c5a8137183988e9bad4a0576cae75e7d4cc0dae77c52f2572805e5:0",
+    "meta-ui/agents/openai.yaml": "5d0823642cb11a5453538d0ecfdd0d08cb802d031b2a2bc3a1dc555272d04e04:0",
+    "meta-verify/SKILL.md": "2a0a5728dc331eb2dd3d987c61a24a7108e00001870adf9802f3daacabc214ff:0",
+    "ui-design-foundations/SKILL.md": "ef88306ce0a91be7c3675d2cebb4d0ac4e23ba1aeb643c5b159a3a7834906e5f:0",
+    "ui-design-foundations/agents/openai.yaml": "2c3cbd3361b526fdf6962b43afbe2f5b48ffa33bdb30ba69e22cec582fcf2ffc:0"
+  },
+  "lock": "0a8c24ca4f290859697fc20f50a0be81ab06b29ed147b764ddd977b4b5535c9b"
+}

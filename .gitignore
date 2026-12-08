@@ -1,1 +1,4 @@
 .agents/
+.build.lock
+.skills-build-*/
+__pycache__/

@@ -1,6 +1,6 @@
 ---
 name: meta-ui
-description: Orchestrate UI foundations, anti-neuroslop copy review, modern web guidance, and code audit for a comprehensive interface pass. Use when the user invokes meta-ui or requests maximum-quality end-to-end web UI design, implementation, or review.
+description: "Orchestrate UI foundations, anti-neuroslop copy review, modern web guidance, and code audit for a comprehensive interface pass. Use when the user invokes meta-ui or requests maximum-quality end-to-end web UI design, implementation, or review."
 ---
 
 # UI Max

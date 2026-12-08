@@ -1,0 +1,8 @@
+class Dependency {
+  required: Boolean
+  source: "package"|"locked"|"dotfiles"|"work"
+}
+
+name: String
+document: String
+dependencies: Mapping<String, Dependency> = new {}

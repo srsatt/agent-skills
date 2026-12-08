@@ -1,0 +1,87 @@
+{
+  "skills": {
+    "archify": {
+      "computedHash": "f0f65e8bb367133730a97ce6c1b798e9919ec636b4b8619c32caf0f4a644eace",
+      "source": "archify.si",
+      "sourceType": "well-known",
+      "sourceUrl": "https://archify.si",
+      "wellKnownDigest": "sha256:4a17373c724aec1ee821e07f3516941d7c378639f82d75253091805aee0e1877"
+    },
+    "archify-pr": {
+      "computedHash": "0cb5490cddf71ae0297b72a048068189190d6e67c2dcd2b54916edfee564ab19",
+      "source": "archify.si",
+      "sourceType": "well-known",
+      "sourceUrl": "https://archify.si",
+      "wellKnownDigest": "sha256:d0e4ef9eabb6d74a5fca4bb50182e5acbc61019b2c5636cd930bf53b127f5422"
+    },
+    "caveman": {
+      "computedHash": "b51af74aacdadbc3c2d6bb79f05db58dc521854b87f7ffabd48faf286a81ed31",
+      "skillPath": "skills/caveman/SKILL.md",
+      "source": "juliusbrussee/caveman",
+      "sourceType": "github"
+    },
+    "code-review-and-quality": {
+      "commit": "39b723ceebf81474d0557c1fecd01eddab585563",
+      "computedHash": "55dfc44b9cce8f74673005d566a1af57e9c95694f1c89b964a9d12b7ae76930c",
+      "skillPath": "skills/code-review-and-quality/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
+    },
+    "fallow": {
+      "commit": "a7cdd40762802200fd7422adfee1c52ab48006bc",
+      "computedHash": "183b6188d3956e2dec36a61463fc9ca9ea8e05ed606ef5f39aa8842a576e8960",
+      "skillPath": "fallow/skills/fallow/SKILL.md",
+      "source": "fallow-rs/fallow-skills",
+      "sourceType": "github"
+    },
+    "fallow-review": {
+      "commit": "a7cdd40762802200fd7422adfee1c52ab48006bc",
+      "computedHash": "d7225ed4328b573e01d570a8bbee519a611e667d4833f300dcce45bc4eba8724",
+      "skillPath": "fallow/skills/fallow-review/SKILL.md",
+      "source": "fallow-rs/fallow-skills",
+      "sourceType": "github"
+    },
+    "modern-web-guidance": {
+      "commit": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6",
+      "computedHash": "3bbe99737af239ef4acf33763f7cdf2c9695a0f9a46d07597908a264708d7002",
+      "skillPath": "skills/modern-web-guidance/SKILL.md",
+      "source": "GoogleChrome/modern-web-guidance",
+      "sourceType": "github"
+    },
+    "no-comments": {
+      "commit": "4d765844c6c93c170ea776e338068c78f9d56030",
+      "computedHash": "1de806dd7db5b65c0d06cda8485be3bc368ae7005c5bb269098bef1fa64b686a",
+      "ref": "main",
+      "skillPath": "pstack/skills/no-comments/SKILL.md",
+      "source": "cursor/plugins",
+      "sourceType": "github"
+    },
+    "nodejs-cli-best-practices": {
+      "computedHash": "99b2b664dee68e3a98bc284a80ebb2fe8c3446f5fa37d0c8892e633d8e4aa97d",
+      "skillPath": ".github/skills/nodejs-cli-best-practices/SKILL.md",
+      "source": "lirantal/gh-cp",
+      "sourceType": "github"
+    },
+    "test-audit": {
+      "commit": "5baae5b03687d64174fee6506d392726a5a6d8f4",
+      "computedHash": "54608e253043cb7f3d694aec756ba6169c37de42d71194ffce6810a7328469dd",
+      "skillPath": "skills/test-audit/SKILL.md",
+      "source": "mblode/agent-skills",
+      "sourceType": "github"
+    },
+    "testing-anti-patterns": {
+      "computedHash": "9f3dd884e778978581fbf5b7acfc004d7880ca323fb49a610d56da74beaaeb2a",
+      "skillPath": "src/skills/testing-anti-patterns/SKILL.md",
+      "source": "event4u-app/agent-config",
+      "sourceType": "github"
+    },
+    "web-design-guidelines": {
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "computedHash": "5994e4cfd86144903d2ba750f862b9e36af15e3297aac983679e347b99f6cb71",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
